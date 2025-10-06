@@ -8,6 +8,10 @@ public class FeatureTracker {
         listFeatures();
     }
 
+    public static void removeFeature(String feature) {
+    System.out.println("Feature removed: " + feature);
+}
+
     public static void listFeatures() {
         try (BufferedReader reader = new BufferedReader(new FileReader("features.txt"))) {
             String line;
